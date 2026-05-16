@@ -10,7 +10,8 @@ from datetime import datetime
 # ─────────────────────────────────────────────
 #  CONFIGURACIÓN  ← Edita estos valores
 # ─────────────────────────────────────────────
-DISCORD_TOKEN = "MTUwNTMxNTA3NzU4MTA0OTk1Ng.GJgCtx.l6zJhXceNuyKkKuIT_QI8YPe1zRDckLAATaSvY"
+import os
+DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
 CHANNEL_ID    = 1505317334368124958   # ID del canal donde se enviarán las alertas
 INTERVAL_MIN  = 30                   # cada cuántos minutos revisa el precio
 # ─────────────────────────────────────────────
